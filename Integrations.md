@@ -14,8 +14,8 @@ All integrations are optional. Magic Treasures only needs [GottschCore](https://
 
 | Magic Treasures | Treasure2 |
 |---|---|
-| 1.3.x (Forge 1.20.1) | 3.8.1 or later |
-| 2.x (NeoForge 1.21.1) | 5.0.0 or later |
+| Forge 1.20.1 | 3.8.1 or later |
+| NeoForge 1.21.1 | 5.0.0 or later (5.0.3 recommended) |
 
 ## Curios
 

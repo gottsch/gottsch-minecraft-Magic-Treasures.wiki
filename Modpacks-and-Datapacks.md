@@ -4,7 +4,7 @@ For modpack makers, datapack authors and server owners. This is the only page wh
 
 | | Forge 1.20.1 | NeoForge 1.21.1 |
 |---|---|---|
-| Magic Treasures | 1.3.x | 2.x |
+| Magic Treasures | 1.3.x | 1.3.2+ |
 | Loader | Forge 47+ | NeoForge 21.1.117+ |
 | GottschCore | 2.6.0+ | 2.7.0+ |
 | Treasure2 (optional) | 3.8.1+ | 5.0.0+ |
