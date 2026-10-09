@@ -48,9 +48,9 @@ Cast when you take damage. Shields and resistances pay their mana cost out of th
 | **Fire Resistance** + | 1 | Common | Resists 30% of fire damage | damage resisted | - | - |
 | **Fire Ward** + | 4 | Scarce | Resists 70% of fire damage | damage resisted | - | - |
 | **Blessing of the Phoenix** | 7 | Rare | Resists 100% of fire damage | damage resisted | - | - |
-| **Magic Resistance** + | 2 | Common | Resists 30% of poison damage | damage resisted | - | - |
-| **Magic Ward** + | 5 | Scarce | Resists 70% of poison damage | damage resisted | - | - |
-| **Sal'andaar's Magic Coat** | 8 | Epic | Resists 100% of poison damage | damage resisted | - | - |
+| **Magic Resistance** + | 2 | Common | Resists 30% of magic damage (potions, poison, evoker fangs) | damage resisted | - | - |
+| **Magic Ward** + | 5 | Scarce | Resists 70% of magic damage (potions, poison, evoker fangs) | damage resisted | - | - |
+| **Sal'andaar's Magic Coat** | 8 | Epic | Resists 100% of magic damage (potions, poison, evoker fangs) | damage resisted | - | - |
 | **Wither Resistance** + | 3 | Uncommon | Resists 30% of wither damage | damage resisted | - | - |
 | **Wither Ward** + | 6 | Rare | Resists 70% of wither damage | damage resisted | - | - |
 | **Wither's Skin** + | 8 | Epic | Resists 90% of wither damage | damage resisted | - | - |
