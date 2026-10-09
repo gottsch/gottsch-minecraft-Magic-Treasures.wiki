@@ -34,6 +34,8 @@ Magic Treasures adds items to vanilla chests. When a chest rolls Magic Treasures
 | Legendary | Bastion treasure, Stronghold library and crossing | 20% | 2 |
 | Mythical | End City, Woodland Mansion | 20% | 2 |
 
+> **Note:** before Magic Treasures 1.3.2 (Forge 1.20.1) and 2.0.0 (NeoForge 1.21.1), only Epic chests got Magic Treasures loot; the other rarities never matched their chests. Update to get loot in all of them.
+
 Each rarity can be turned off in the config (see [Modpacks and Datapacks](Modpacks-and-Datapacks#config)).
 
 ## Mob drops
