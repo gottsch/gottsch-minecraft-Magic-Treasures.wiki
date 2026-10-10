@@ -14,4 +14,5 @@
 - [Spells](Spells)
 - [Jewelry Stats](Jewelry-Stats)
 - [Named Jewelry](Named-Jewelry)
+- [Advancements](Advancements)
 - [Modpacks and Datapacks](Modpacks-and-Datapacks)

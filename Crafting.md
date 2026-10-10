@@ -20,6 +20,21 @@ Crafted jewelry is Regular size with no gem and no spells. Next, [add a gem and 
 
 The ingredients use common tags, so ingots and bones from other mods work too.
 
+## Jewelry Pliers
+
+*Added in 1.4.0.*
+
+Craft them from 2 Iron Ingots and 1 Iron Nugget:
+
+```
+   [Nugget]
+[Ingot]  [Ingot]
+```
+
+Put the pliers and a piece of jewelry with a gem in a crafting grid to **get the gem back. The jewelry is destroyed**, along with its spells. The pliers come back with 1 use spent; they last 64 uses.
+
+This is the opposite of [removing a gem at the anvil](Anvil#remove-a-gem), which keeps the jewelry and destroys the gem.
+
 ## Silver
 
 Silver is only used for jewelry. There are no silver tools or armor.

@@ -62,14 +62,14 @@ Damage nearby hostile mobs. Harm and Drain cast on their own; Reflection casts w
 
 | Spell | Level | Rarity | Effect | Mana cost | Timing | Range |
 |---|---|---|---|---|---|---|
-| **Harm** + | 2 | Common | Hits one hostile mob for 2 hp | 2 | cooldown 10 s | 2 blocks |
-| **Mind Jab** + | 4 | Uncommon | Hits one hostile mob for 3 hp | 4 | cooldown 9 s | 2.5 blocks |
-| **Mind Fist** + | 6 | Rare | Hits one hostile mob for 4 hp | 5 | cooldown 8 s | 3 blocks |
+| **Harm** + | 2 | Common | Hits one hostile mob for 3 hp | 2 | cooldown 10 s | 4 blocks |
+| **Mind Jab** + | 4 | Uncommon | Hits one hostile mob for 4.5 hp | 4 | cooldown 9 s | 5 blocks |
+| **Mind Fist** + | 6 | Rare | Hits one hostile mob for 6 hp | 5 | cooldown 8 s | 6 blocks |
 | **Drain** + | 3 | Uncommon | Drains 2 hp from each hostile mob and heals you | 2 | every 9 s | 2 blocks |
 | **Greater Drain** + | 6 | Scarce | Drains 4 hp from each hostile mob and heals you | 3 | every 7.5 s | 4 blocks |
 | **Desiccate** + | 9 | Epic | Drains 6 hp from each hostile mob and heals you | 4 | every 6 s | 6 blocks |
-| **Reflection** + | 3 | Uncommon | Reflects 100% of damage onto mobs | up to 5 | cooldown 5 s | 3 blocks |
-| **Crushing Response** + | 6 | Rare | Reflects 200% of damage onto mobs | up to 8 | cooldown 5 s | 6 blocks |
+| **Reflection** + | 3 | Uncommon | Reflects 100% of damage onto the mob that hit you | up to 5 | cooldown 5 s | 3 blocks |
+| **Crushing Response** + | 6 | Rare | Reflects 200% of damage onto the mob that hit you | up to 8 | cooldown 5 s | 6 blocks |
 | **Paladin Strike** | 4 | Scarce | Your hit does +4 hp, costing up to 2 of your hp | 1 | cooldown 5 s | - |
 | **Paladin Smite** | 8 | Scarce | Your hit does +8 hp, costing up to 2 of your hp | 2 | cooldown 5 s | - |
 

@@ -23,7 +23,7 @@ Pearls (White and Black) and Diamonds don't come from Magic Treasures ores.
 
 ## Chest loot
 
-Magic Treasures adds items to vanilla chests. When a chest rolls Magic Treasures loot, it adds items of that chest's **rarity**, picked from jewelry, gems and spell scrolls of that rarity. From Scarce up, recipe scrolls can turn up too.
+Magic Treasures adds items to vanilla chests. When a chest rolls Magic Treasures loot, it adds items of that chest's **rarity**, picked from jewelry, gems and spell scrolls of that rarity. From Scarce up, recipe scrolls can turn up too, and from Rare up (from 1.4.0) so can the [Skull Belt](Jewelry#skull-belt-mana-well).
 
 | Rarity | Chests | Chance | Items |
 |---|---|---|---|

@@ -19,7 +19,9 @@ All integrations are optional. Magic Treasures only needs [GottschCore](https://
 
 ## Curios
 
-With [Curios](https://www.curseforge.com/minecraft/mc-mods/curios), jewelry is worn in Curios slots: 1 ring, 1 necklace, 1 bracelet and 1 belt. Curios replaces the default setup, so hotbar jewelry no longer casts.
+With [Curios](https://www.curseforge.com/minecraft/mc-mods/curios), jewelry is worn in Curios slots: 1 ring, 1 necklace, 1 bracelet and 1 belt. Curios replaces the default setup, so hotbar jewelry no longer casts. The belt slot holds the [Skull Belt](Jewelry#skull-belt-mana-well).
+
+Wearing a ring, a necklace and a bracelet at once earns the **Fully Adorned** [advancement](Advancements).
 
 Modpacks can add more ring slots (see [Modpacks and Datapacks](Modpacks-and-Datapacks#curios-slots)).
 

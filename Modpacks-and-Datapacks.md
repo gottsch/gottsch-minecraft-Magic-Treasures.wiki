@@ -31,7 +31,21 @@ Jewelry from a 1.20.1 world doesn't keep its Magic Treasures data (mana, spells,
 | `enableRareEntityLootModifier` | true | Drops from the rare mob group (blaze, ghast and more) |
 | `enableEpicEntityLootModifier` | true | Drops from bosses (Ender Dragon, Wither, Warden and more) |
 
+| `enableFishingJunkChestLootModifier` | true | Magic Treasures items in fishing junk catches (10%) |
+| `enableFishingTreasureChestLootModifier` | true | Magic Treasures items in fishing treasure catches (10%) |
+
 Which chests and mobs are in each group is listed on [Where to Find](Where-to-Find). Treasure2's own chests aren't affected by these options.
+
+> **Note:** before 1.4.0 the two fishing options did nothing: fishing junk never gave Magic Treasures loot, and fishing treasure followed `enableScarceChestLootModifier`. In a datapack, a `magictreasures:default` loot modifier can name the option that controls it with `"config"` (`fishing_junk`, `fishing_treasure`, or a rarity).
+
+### Client config
+
+*From 1.4.0.* `config/magictreasures-client.toml`, section `[client]`. Each player sets these for themselves, even on a server:
+
+| Option | Default | Turns on or off |
+|---|---|---|
+| `enableSpellParticles` | true | The spark particles spells make when they cast |
+| `showTooltipIcon` | true | The item drawn beside its name in Magic Treasures tooltips |
 
 `magictreasures-common.toml` has the mod's log settings (level, file size, folder).
 
@@ -78,7 +92,7 @@ Magic Treasures' own tags, in `magictreasures:`:
 |---|---|
 | `jewelry/stones/tier/tier1` … `tier6` | Which items count as gems, and their tier |
 | `jewelry/stones/rechargers` | Items that recharge jewelry at the anvil |
-| `tools/stone_removal` | Tools that remove a gem at the anvil |
+| `tools/stone_removal` | Tools that remove a gem at the anvil (shears only from 1.4.0; axes were used up by the anvil) |
 | `jewelry/rarity/<rarity>` | Which jewelry can appear in loot of a rarity |
 | `jewelry/castle_ring/...` | Gems a Castle Ring accepts |
 

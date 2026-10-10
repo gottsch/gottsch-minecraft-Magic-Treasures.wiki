@@ -5,9 +5,9 @@ Everything you do to jewelry after making it happens at an anvil. Put the **jewe
 | To | Right slot | Needs |
 |---|---|---|
 | [Add a gem](#add-a-gem) | A gem | Jewelry with no gem |
-| [Remove a gem](#remove-a-gem) | Shears, or a stone, iron, diamond or netherite axe | Jewelry with a gem |
+| [Remove a gem](#remove-a-gem) | Shears | Jewelry with a gem |
 | [Add a spell](#add-a-spell) | A spell scroll | Jewelry with no spells |
-| [Recharge](#recharge) | Amethyst Shard, Emerald or Recharge Scroll | Jewelry with a gem and recharges left |
+| [Recharge](#recharge) | Amethyst Shard, Emerald or Recharge Scroll | Jewelry with a gem and recharges left, or a Skull Belt that isn't full |
 | [Repair](#repair) | Any Magic Treasures jewelry | Repairs left |
 
 ## Add a gem
@@ -20,9 +20,13 @@ Some jewelry is picky: **Castle Rings** only take a Ruby or Sapphire, and **Hawk
 
 ## Remove a gem
 
-Shears or an axe (stone, iron, diamond or netherite) in the right slot. **The gem is destroyed, not returned**, and so is the tool. The jewelry loses the gem's mana and recharges.
+Shears in the right slot. **The gem is destroyed, not returned**, and so are the shears. The jewelry loses the gem's mana and recharges.
 
 Use this to swap a weak gem for a better one.
+
+To keep the gem instead, use [Jewelry Pliers](Crafting#jewelry-pliers) in a crafting grid. That destroys the jewelry and gives you the gem back.
+
+Before 1.4.0, axes also worked here (and were used up).
 
 ## Add a spell
 
@@ -39,6 +43,7 @@ An Amethyst Shard, Emerald or Recharge Scroll in the right slot. With [Diamethys
 
 - Refills the jewelry's **mana completely** and uses **1 recharge**.
 - The jewelry **must have a gem**: recharges come from gems, so jewelry without one can't be recharged.
+- A [Skull Belt](Jewelry#skull-belt-mana-well) recharges the same way (from 1.4.0). It has 2 recharges of its own and can't be recharged while full.
 
 ## Repair
 

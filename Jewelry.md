@@ -10,7 +10,7 @@ Jewelry is the heart of Magic Treasures. Each piece holds its own mana and casts
 - **Necklaces**
 - **Bracelets**
 
-Belts have a Curios slot but no belts are available yet.
+Belts are worn in the Curios belt slot (without Curios, keep them in your hotbar). The only belt so far is the [Skull Belt](#skull-belt-mana-well), a mana reservoir rather than spell jewelry.
 
 ## Wearing jewelry
 
@@ -32,13 +32,27 @@ Hold **Shift** over a piece of jewelry to see:
 | **Spells** | Its spells and what they do. A **+** after a name means the spell stacks with the same spell on other jewelry. |
 | C / E / Fq / Cd / R | Its spell modifiers: mana **C**ost, **E**ffect, **F**re**q**uency, **C**oo**ld**own and **R**ange. |
 
+From 1.4.0, Magic Treasures tooltips also show the item, at double size, beside its name. Turn it off with `showTooltipIcon` in the client config (see [Modpacks and Datapacks](Modpacks-and-Datapacks#client-config)).
+
 ## Mana
 
-Every spell cast takes mana from the jewelry it's on (see [Spells](Spells) for each spell's cost).
+Every spell cast takes mana from the jewelry it's on (see [Spells](Spells) for each spell's cost). Every cast costs at least 1 mana (from 1.4.0).
 
-- Mana **does not refill on its own.** When it runs out, that jewelry stops casting.
+- Mana **does not refill on its own.** When it runs out, that jewelry stops casting, unless you wear a [Skull Belt](#skull-belt-mana-well) with mana left.
 - **Recharge** it at an anvil to refill it completely. See [Anvil](Anvil#recharge).
 - Setting a gem adds mana, and bigger jewelry holds more. See [Jewelry Stats](Jewelry-Stats).
+
+## Skull Belt (mana well)
+
+*Added in 1.4.0.*
+
+The Skull Belt holds **250 mana** for your jewelry. Wear it in the Curios belt slot, hold it in either hand, or (without Curios) keep it anywhere in your hotbar.
+
+- When a spell costs more mana than its jewelry has left, the **rest comes from the belt**. The jewelry's own mana is always used first.
+- So jewelry with 0 mana keeps casting while the belt has mana.
+- It has no spells, durability or gem of its own.
+- **Recharge** it at an anvil like jewelry: 2 recharges, each refilling it completely (see [Anvil](Anvil#recharge)).
+- Found in Rare, Epic, Legendary and Mythical chests (see [Where to Find](Where-to-Find#chest-loot)).
 
 ## Durability
 
@@ -65,3 +79,4 @@ Jewelry made at a crafting table starts empty. Add a spell with a spell scroll a
 - Spells cast **automatically**. You don't press anything.
 - When you wear several pieces, spells with a higher priority (shields and resistances) cast before others.
 - A spell without a **+** only casts once at a time, even if several pieces you're wearing have it.
+- From 1.4.0, spells show when they work: glowing sparks (a violet bolt for Harm, crimson for Drain, a cyan ripple for Reflection, blue for Mana Shield and so on), and Harm and Cheat Death play a sound. Turn the sparks off with `enableSpellParticles` in the client config (see [Modpacks and Datapacks](Modpacks-and-Datapacks#client-config)).
