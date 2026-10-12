@@ -1,11 +1,12 @@
 # Spells
 
-Every spell, with the base numbers it has before jewelry modifies them. The jewelry's material and gem change mana cost, effect, duration, cooldown, frequency and range (see [Jewelry Stats](Jewelry-Stats)), so the tooltip on a real piece can show slightly different numbers.
+Every spell, with the base numbers it has before jewelry modifies them. The jewelry's material and gem change mana cost, effect, duration, cooldown and range (see [Jewelry Stats](Jewelry-Stats)), so the tooltip on a real piece can show slightly different numbers.
 
 - **Level:** the jewelry's *Spell Max. Level* must be at least this to take the scroll.
 - **Rarity:** how rare the scroll is in loot.
 - **+ (stacks):** a **+** after a spell's name in-game means several pieces with that spell all cast. Without it, only one spell of that kind casts at a time, even if you wear several.
 - **Mana cost:** taken from the jewelry's mana each cast. Each cast also uses 1 durability (see [Jewelry](Jewelry)).
+- **Id** (for datapacks, *from 2.0.0*): `magictreasures:` and the name in lower case, spaces as underscores and apostrophes dropped: `magictreasures:greater_healing`, `magictreasures:salandaars_magic_coat`. A named piece's `spells` list uses these (see [Jewelry Datapacks](Jewelry-Datapacks)).
 
 ## Scroll colors
 

@@ -1,15 +1,17 @@
 # Jewelry Stats
 
-How a piece of jewelry's stats are worked out from its **material**, **size** and **gem**. Named jewelry (see [Named Jewelry](Named-Jewelry)) sets some of these directly instead.
+How a piece of jewelry's stats are worked out from its **material**, **style** and **gem**. Named jewelry (see [Named Jewelry](Named-Jewelry)) sets some of these directly instead.
+
+*From 2.0.0* these numbers are JSON in the mod, and a datapack can change them or add its own materials, gems and styles: see [Jewelry Datapacks](Jewelry-Datapacks). The tables below are the built-in values.
 
 ## Formulas
 
 | Stat | How it's calculated |
 |---|---|
-| Durability (uses) | material uses × size uses multiplier |
-| Max mana | (material mana + gem mana) × size mana multiplier |
-| Spell max level | material max level + size bonus |
-| Repairs | material repairs + size repairs |
+| Durability (uses) | material uses × style uses multiplier |
+| Max mana | (material mana + gem mana) × style mana multiplier |
+| Spell max level | material max level + style bonus |
+| Repairs | material repairs + style repairs |
 | Recharges | gem recharges (no gem = no recharges) |
 | Spell modifiers | material modifier × gem modifier |
 
@@ -19,19 +21,19 @@ How a piece of jewelry's stats are worked out from its **material**, **size** an
 |---|---|---|---|---|---|
 | Wood | 40 | 20 | 0 | 2 | - |
 | Iron | 200 | 50 | 3 | 3 | Duration ×1.25 |
-| Copper | 75 | 50 | 1 | 4 | Cooldown ×0.95, Frequency ×0.95 |
+| Copper | 75 | 50 | 1 | 4 | Cooldown ×0.95 |
 | Silver | 150 | 75 | 2 | 5 | Mana cost ×0.95 |
-| Gold | 150 | 100 | 2 | 6 | Mana cost ×0.925, Cooldown ×0.96, Frequency ×0.96 |
+| Gold | 150 | 100 | 2 | 6 | Mana cost ×0.925, Cooldown ×0.96 |
 | Bone | 200 | 50 | 0 | 7 | Mana cost ×1.05, Effect ×1.25 |
 | Blood | 250 | 100 | 2 | 8 | Mana cost ×0.9 |
 | Shadow | 275 | 125 | 3 | 9 | Mana cost ×1.1, Effect ×1.5 |
-| Atium | 325 | 200 | 3 | 10 | Mana cost ×0.9, Effect ×1.12, Duration ×1.5, Cooldown ×0.9, Frequency ×0.9, Range ×1.1 |
+| Atium | 325 | 200 | 3 | 10 | Mana cost ×0.9, Effect ×1.12, Duration ×1.5, Cooldown ×0.9, Range ×1.1 |
 
-Shadow and Atium are only used by special jewelry. For spell modifiers, below 1 is better for mana cost, cooldown and frequency (cheaper, faster); above 1 is better for effect, duration and range.
+Shadow and Atium are only used by special jewelry. For spell modifiers, below 1 is better for mana cost and cooldown (cheaper, faster); above 1 is better for effect, duration and range.
 
-## Sizes
+## Styles
 
-| Size | Uses × | Mana × | Spell max level | Repairs |
+| Style | Uses × | Mana × | Spell max level | Repairs |
 |---|---|---|---|---|
 | Regular | ×1 | ×1 | +0 | +0 |
 | Great | ×2 | ×1.5 | +1 | +1 |
@@ -43,20 +45,20 @@ Shadow and Atium are only used by special jewelry. For spell modifiers, below 1 
 |---|---|---|---|---|
 | 1 | Topaz | +25 | 1 | - |
 | 2 | Onyx | +50 | 1 | - |
-| 3 | Diamond | +75 | 2 | Mana cost ×0.98, Cooldown ×0.98, Frequency ×0.98 |
-| 4 | Jadeite | +100 | 2 | Mana cost ×0.96, Effect ×1.03, Cooldown ×0.96, Frequency ×0.96 |
-| 5 | Ruby, White Pearl | +125 | 3 | Mana cost ×0.94, Effect ×1.06, Cooldown ×0.94, Frequency ×0.94, Range ×1.03 |
-| 6 | Sapphire, Black Pearl | +150 | 4 | Mana cost ×0.92, Effect ×1.1, Cooldown ×0.92, Frequency ×0.92, Range ×1.06 |
+| 3 | Diamond | +75 | 2 | Mana cost ×0.98, Cooldown ×0.98 |
+| 4 | Jadeite | +100 | 2 | Mana cost ×0.96, Effect ×1.03, Cooldown ×0.96 |
+| 5 | Ruby, White Pearl | +125 | 3 | Mana cost ×0.94, Effect ×1.06, Cooldown ×0.94, Range ×1.03 |
+| 6 | Sapphire, Black Pearl | +150 | 4 | Mana cost ×0.92, Effect ×1.1, Cooldown ×0.92, Range ×1.06 |
 
 Treasure2's Topaz, Onyx, Ruby, Sapphire, White Pearl and Black Pearl count as the same gems.
 
 ## All standard jewelry
 
-Every material and size, with no gem and with each gem. Rings, necklaces and bracelets of the same material and size have the same stats.
+Every material and style, with no gem and with each gem. Rings, necklaces and bracelets of the same material and style have the same stats.
 
 ### Wood
 
-| Size | Gem | Uses | Mana | Max level | Repairs | Recharges |
+| Style | Gem | Uses | Mana | Max level | Repairs | Recharges |
 |---|---|---|---|---|---|---|
 | Regular | - | 40 | 20 | 2 | 0 | 0 |
 | Regular | Topaz | 40 | 45 | 2 | 0 | 1 |
@@ -70,7 +72,7 @@ Every material and size, with no gem and with each gem. Rings, necklaces and bra
 
 ### Iron
 
-| Size | Gem | Uses | Mana | Max level | Repairs | Recharges |
+| Style | Gem | Uses | Mana | Max level | Repairs | Recharges |
 |---|---|---|---|---|---|---|
 | Regular | - | 200 | 50 | 3 | 3 | 0 |
 | Regular | Topaz | 200 | 75 | 3 | 3 | 1 |
@@ -102,7 +104,7 @@ Every material and size, with no gem and with each gem. Rings, necklaces and bra
 
 ### Copper
 
-| Size | Gem | Uses | Mana | Max level | Repairs | Recharges |
+| Style | Gem | Uses | Mana | Max level | Repairs | Recharges |
 |---|---|---|---|---|---|---|
 | Regular | - | 75 | 50 | 4 | 1 | 0 |
 | Regular | Topaz | 75 | 75 | 4 | 1 | 1 |
@@ -134,7 +136,7 @@ Every material and size, with no gem and with each gem. Rings, necklaces and bra
 
 ### Silver
 
-| Size | Gem | Uses | Mana | Max level | Repairs | Recharges |
+| Style | Gem | Uses | Mana | Max level | Repairs | Recharges |
 |---|---|---|---|---|---|---|
 | Regular | - | 150 | 75 | 5 | 2 | 0 |
 | Regular | Topaz | 150 | 100 | 5 | 2 | 1 |
@@ -166,7 +168,7 @@ Every material and size, with no gem and with each gem. Rings, necklaces and bra
 
 ### Gold
 
-| Size | Gem | Uses | Mana | Max level | Repairs | Recharges |
+| Style | Gem | Uses | Mana | Max level | Repairs | Recharges |
 |---|---|---|---|---|---|---|
 | Regular | - | 150 | 100 | 6 | 2 | 0 |
 | Regular | Topaz | 150 | 125 | 6 | 2 | 1 |
@@ -198,7 +200,7 @@ Every material and size, with no gem and with each gem. Rings, necklaces and bra
 
 ### Bone
 
-| Size | Gem | Uses | Mana | Max level | Repairs | Recharges |
+| Style | Gem | Uses | Mana | Max level | Repairs | Recharges |
 |---|---|---|---|---|---|---|
 | Regular | - | 200 | 50 | 7 | 0 | 0 |
 | Regular | Topaz | 200 | 75 | 7 | 0 | 1 |
@@ -228,6 +230,6 @@ Every material and size, with no gem and with each gem. Rings, necklaces and bra
 | Lord's | Sapphire | 600 | 400 | 9 | 2 | 4 |
 | Lord's | Black Pearl | 600 | 400 | 9 | 2 | 4 |
 
-Lord's size exists for rings and necklaces only. Wood jewelry only comes in Regular size.
+Lord's style exists for rings and necklaces only. Wood jewelry only comes in Regular style.
 
 *Generated from the mod's source; the numbers are the same in 1.20.1 and 1.21.1.*

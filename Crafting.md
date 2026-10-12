@@ -16,7 +16,7 @@ Each scroll is used up when you craft with it. Combine it with **4 of a material
 | Gold | 4 Gold Ingots | Gold Ring / Necklace / Bracelet |
 | Bone | 4 Bones | Bone Ring / Necklace / Bracelet |
 
-Crafted jewelry is Regular size with no gem and no spells. Next, [add a gem and a spell](Anvil). Wood, Great and Lord's jewelry, and jewelry with gems already set, are only found as loot.
+Crafted jewelry is Regular style with no gem and no spells. Next, [add a gem and a spell](Anvil). Wood, Great and Lord's jewelry, and jewelry with gems already set, are only found as loot.
 
 The ingredients use common tags, so ingots and bones from other mods work too.
 

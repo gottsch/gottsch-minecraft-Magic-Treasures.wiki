@@ -62,12 +62,12 @@ Every cast also uses **1 durability**.
 - **Repair** it at an anvil to restore full durability. See [Anvil](Anvil#repair).
 - Some [named jewelry](Named-Jewelry) has infinite durability.
 
-## Materials and sizes
+## Materials and styles
 
 What a piece is made of and how big it is sets its stats.
 
 - **Materials:** Wood, Iron, Copper, Silver, Gold and Bone, plus Blood, Shadow and Atium on special pieces. Better materials hold more spell levels and give spell bonuses: gold casts cheaper, bone hits harder, iron makes buffs last longer.
-- **Sizes:** Regular, Great and Lord's. Each size up gives more durability, mana and repairs, and +1 spell max level.
+- **Styles:** Regular, Great and Lord's. Each style up gives more durability, mana and repairs, and +1 spell max level.
 - **Gems** add mana and recharges, and higher-tier gems improve spells.
 
 All the numbers are on [Jewelry Stats](Jewelry-Stats).

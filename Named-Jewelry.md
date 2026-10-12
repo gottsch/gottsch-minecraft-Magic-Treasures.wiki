@@ -4,7 +4,7 @@ Unique pieces with their own names, built-in spells and stats. They're only foun
 
 ## Named pieces
 
-| Name | Rarity | Type | Material, size | Gem | Spells | Mana | Durability | Max level | Recharges | Repairs |
+| Name | Rarity | Type | Material, style | Gem | Spells | Mana | Durability | Max level | Recharges | Repairs |
 |---|---|---|---|---|---|---|---|---|---|---|
 | **Silbro's Ring of Vitality** | Common | Ring | Wood, Regular | - | Lesser Healing | 80 | 40 | 2 | 0 | 1 |
 | **Strongman's Bracers** | Common | Bracelet | Wood, Regular | - | Quick Strength | 50 | 100 | 2 | 1 | 0 |

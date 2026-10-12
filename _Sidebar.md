@@ -16,3 +16,4 @@
 - [Named Jewelry](Named-Jewelry)
 - [Advancements](Advancements)
 - [Modpacks and Datapacks](Modpacks-and-Datapacks)
+- [Jewelry Datapacks](Jewelry-Datapacks)

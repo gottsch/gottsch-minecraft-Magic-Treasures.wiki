@@ -2,6 +2,8 @@
 
 For modpack makers, datapack authors and server owners. This is the only page where Forge 1.20.1 and NeoForge 1.21.1 differ.
 
+To add materials, gems, styles or named jewelry (from 2.0.0), see [Jewelry Datapacks](Jewelry-Datapacks).
+
 | | Forge 1.20.1 | NeoForge 1.21.1 |
 |---|---|---|
 | Magic Treasures | 1.3.x | 1.3.2+ |
@@ -97,3 +99,5 @@ Magic Treasures' own tags, in `magictreasures:`:
 | `jewelry/castle_ring/...` | Gems a Castle Ring accepts |
 
 Add an item to a tier tag to make it a gem; add one to `rechargers` to let it recharge jewelry.
+
+> **From 2.0.0:** gems, their tiers and jewelry rarity come from the jewelry JSON instead (see [Jewelry Datapacks](Jewelry-Datapacks)). The `jewelry/rarity/...` tags are gone, and the tier tags no longer make an item a gem; `rechargers`, `tools/stone_removal` and the common tags work as before.

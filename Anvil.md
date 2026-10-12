@@ -50,4 +50,4 @@ An Amethyst Shard, Emerald or Recharge Scroll in the right slot. With [Diamethys
 Any piece of Magic Treasures jewelry in the right slot (it's used up).
 
 - Restores **full durability** and uses **1 repair**.
-- Jewelry with no repairs left can't be repaired. Some starts with none, like Regular-size Wood and Bone jewelry. Repair before durability hits 0, because at 0 the jewelry breaks.
+- Jewelry with no repairs left can't be repaired. Some starts with none, like Regular-style Wood and Bone jewelry. Repair before durability hits 0, because at 0 the jewelry breaks.
