@@ -37,7 +37,7 @@ mypack/
     jewelry_material/titanium.json
     stone_tier/amber.json
     gemstone/amber.json
-    jewelry_style/fine.json
+    jewelry_style/ornate.json
     jewelry_preset/ambersmiths_band.json
   data/magictreasures/tags/magictreasures/jewelry_material/metals.json
 ```
@@ -60,7 +60,7 @@ mypack/
   "repairs": 3,
   "max_level": 8,
   "factors": { "cost": 0.95, "duration": 1.15 },
-  "styles": ["magictreasures:regular", "magictreasures:great", "mypack:fine"],
+  "styles": ["magictreasures:regular", "magictreasures:great", "mypack:ornate"],
   "gems": ["mypack:amber", "magictreasures:ruby", "magictreasures:sapphire"]
 }
 ```
@@ -124,11 +124,11 @@ titanium to it with `data/magictreasures/tags/magictreasures/jewelry_material/me
 { "replace": false, "values": ["mypack:titanium"] }
 ```
 
-### Style: `jewelry_style/fine.json`
+### Style: `jewelry_style/ornate.json`
 
 ```json
 {
-  "name": "jewelry_style.mypack.fine",
+  "name": "jewelry_style.mypack.ornate",
   "uses_multiplier": 1.25,
   "mana_multiplier": 1.25,
   "types": ["ring"]
@@ -247,7 +247,7 @@ So the cheapest good-looking result is two 16×16 textures: `ring/titanium.png` 
 titanium ring and every amber-set ring of any material then uses them. Draw them to line up with MT's
 `ring/_base.png` and `ring/gem/_overlay.png`.
 
-A style with its own shape (the fine style above) should have no `texture_fallback`, so a gem drawn for the regular
+A style with its own shape (the ornate style above) should have no `texture_fallback`, so a gem drawn for the regular
 ring's gem position never lands on its band.
 
 ## Names
@@ -262,7 +262,7 @@ ring's gem position never lands on its band.
 ```json
 {
   "material.mypack.titanium": "Titanium",
-  "jewelry_style.mypack.fine": "Fine",
+  "jewelry_style.mypack.ornate": "Ornate",
   "jewelry.mypack.ambersmiths_band": "Ambersmith's Band",
   "jewelry.mypack.ambersmiths_band.lore": "Forged where the hive meets the anvil."
 }

@@ -98,12 +98,12 @@ Every material and style, with no gem and with each gem. Rings, necklaces and br
 | Regular | Sapphire | 200 | 200 | 3 | 3 | 4 |
 | Regular | Black Pearl | 200 | 200 | 3 | 3 | 4 |
 | Great | - | 400 | 75 | 4 | 4 | 0 |
-| Great | Topaz | 400 | 112 | 4 | 4 | 1 |
+| Great | Topaz | 400 | 113 | 4 | 4 | 1 |
 | Great | Onyx | 400 | 150 | 4 | 4 | 1 |
 | Great | Diamond | 400 | 188 | 4 | 4 | 2 |
 | Great | Jadeite | 400 | 225 | 4 | 4 | 2 |
-| Great | Ruby | 400 | 262 | 4 | 4 | 3 |
-| Great | White Pearl | 400 | 262 | 4 | 4 | 3 |
+| Great | Ruby | 400 | 263 | 4 | 4 | 3 |
+| Great | White Pearl | 400 | 263 | 4 | 4 | 3 |
 | Great | Sapphire | 400 | 300 | 4 | 4 | 4 |
 | Great | Black Pearl | 400 | 300 | 4 | 4 | 4 |
 | Lord's | - | 600 | 100 | 5 | 5 | 0 |
@@ -139,12 +139,12 @@ Every material and style, with no gem and with each gem. Rings, necklaces and br
 | Regular | Sapphire | 75 | 200 | 4 | 1 | 4 |
 | Regular | Black Pearl | 75 | 200 | 4 | 1 | 4 |
 | Great | - | 150 | 75 | 5 | 2 | 0 |
-| Great | Topaz | 150 | 112 | 5 | 2 | 1 |
+| Great | Topaz | 150 | 113 | 5 | 2 | 1 |
 | Great | Onyx | 150 | 150 | 5 | 2 | 1 |
 | Great | Diamond | 150 | 188 | 5 | 2 | 2 |
 | Great | Jadeite | 150 | 225 | 5 | 2 | 2 |
-| Great | Ruby | 150 | 262 | 5 | 2 | 3 |
-| Great | White Pearl | 150 | 262 | 5 | 2 | 3 |
+| Great | Ruby | 150 | 263 | 5 | 2 | 3 |
+| Great | White Pearl | 150 | 263 | 5 | 2 | 3 |
 | Great | Sapphire | 150 | 300 | 5 | 2 | 4 |
 | Great | Black Pearl | 150 | 300 | 5 | 2 | 4 |
 | Lord's | - | 225 | 100 | 6 | 3 | 0 |
@@ -179,11 +179,11 @@ Every material and style, with no gem and with each gem. Rings, necklaces and br
 | Regular | White Pearl | 150 | 200 | 5 | 2 | 3 |
 | Regular | Sapphire | 150 | 225 | 5 | 2 | 4 |
 | Regular | Black Pearl | 150 | 225 | 5 | 2 | 4 |
-| Great | - | 300 | 112 | 6 | 3 | 0 |
+| Great | - | 300 | 113 | 6 | 3 | 0 |
 | Great | Topaz | 300 | 150 | 6 | 3 | 1 |
 | Great | Onyx | 300 | 188 | 6 | 3 | 1 |
 | Great | Diamond | 300 | 225 | 6 | 3 | 2 |
-| Great | Jadeite | 300 | 262 | 6 | 3 | 2 |
+| Great | Jadeite | 300 | 263 | 6 | 3 | 2 |
 | Great | Ruby | 300 | 300 | 6 | 3 | 3 |
 | Great | White Pearl | 300 | 300 | 6 | 3 | 3 |
 | Great | Sapphire | 300 | 338 | 6 | 3 | 4 |
@@ -223,7 +223,7 @@ Every material and style, with no gem and with each gem. Rings, necklaces and br
 | Great | - | 300 | 150 | 7 | 3 | 0 |
 | Great | Topaz | 300 | 188 | 7 | 3 | 1 |
 | Great | Onyx | 300 | 225 | 7 | 3 | 1 |
-| Great | Diamond | 300 | 262 | 7 | 3 | 2 |
+| Great | Diamond | 300 | 263 | 7 | 3 | 2 |
 | Great | Jadeite | 300 | 300 | 7 | 3 | 2 |
 | Great | Ruby | 300 | 338 | 7 | 3 | 3 |
 | Great | White Pearl | 300 | 338 | 7 | 3 | 3 |
@@ -262,12 +262,12 @@ Every material and style, with no gem and with each gem. Rings, necklaces and br
 | Regular | Sapphire | 200 | 200 | 7 | 0 | 4 |
 | Regular | Black Pearl | 200 | 200 | 7 | 0 | 4 |
 | Great | - | 400 | 75 | 8 | 1 | 0 |
-| Great | Topaz | 400 | 112 | 8 | 1 | 1 |
+| Great | Topaz | 400 | 113 | 8 | 1 | 1 |
 | Great | Onyx | 400 | 150 | 8 | 1 | 1 |
 | Great | Diamond | 400 | 188 | 8 | 1 | 2 |
 | Great | Jadeite | 400 | 225 | 8 | 1 | 2 |
-| Great | Ruby | 400 | 262 | 8 | 1 | 3 |
-| Great | White Pearl | 400 | 262 | 8 | 1 | 3 |
+| Great | Ruby | 400 | 263 | 8 | 1 | 3 |
+| Great | White Pearl | 400 | 263 | 8 | 1 | 3 |
 | Great | Sapphire | 400 | 300 | 8 | 1 | 4 |
 | Great | Black Pearl | 400 | 300 | 8 | 1 | 4 |
 | Lord's | - | 600 | 100 | 9 | 2 | 0 |
