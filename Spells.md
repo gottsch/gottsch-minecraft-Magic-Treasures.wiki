@@ -94,5 +94,3 @@ Give you a potion effect, then wait out a cooldown before they can cast again.
 | **Greater Invisibility** | 7 | Rare | Invisibility for 2 min | 20 | cooldown 3 min | - |
 | **Water Breathing** | 2 | Common | Water Breathing for 1 min | 5 | cooldown 2 min | - |
 | **Greater Water Breathing** | 4 | Scarce | Water Breathing for 2 min | 10 | cooldown 2 min | - |
-
-*47 spells. Generated from the mod's source; the numbers are the same in 1.20.1 and 1.21.1.*
