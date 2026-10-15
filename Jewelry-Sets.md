@@ -18,15 +18,15 @@ Each of the four legendary jewelers left a set: their jewelry, plus a weapon and
 
 ## Sal'andaar's Anvilwork
 
-*The smith. Wards, and work that lasts.*
+*The runesmith. Wards, and work that lasts.*
 
 | Piece | Kind | Notes |
 |---|---|---|
 | **Sal'andaar's Ward** | Necklace | Mana Tower Shield. See [Named Jewelry](Named-Jewelry) |
 | **Ring of Fortitude** | Ring | Shadow Armor |
-| **Smith's Cuff** | Bracelet | Silver, Great; Reflection; 350 mana, 400 durability, max level 6, 3 recharges, 3 repairs; spells cost 10% less mana |
+| **Runesmith's Cuff** | Bracelet | Silver, Great; Reflection; 350 mana, 400 durability, max level 6, 3 recharges, 3 repairs; spells cost 10% less mana |
 | **Stonemark Hammer** | Weapon | 11 damage, 0.9 attacks/s; siphon 2; 450 durability; repair with iron |
-| **Smith's Helm** | Helmet | 3 armor, 1 toughness; 275 durability; repair with iron |
+| **Runesmith's Helm** | Helmet | 3 armor, 1 toughness; 275 durability; repair with iron |
 | **Anvil Shield** | Shield | 450 durability; repair with iron |
 
 | Pieces | Bonus |
