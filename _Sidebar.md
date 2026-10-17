@@ -15,6 +15,7 @@
 - [Jewelry Stats](Jewelry-Stats)
 - [Named Jewelry](Named-Jewelry)
 - [Jewelry Sets](Jewelry-Sets)
+- [Lore Books](Lore-Books)
 - [Advancements](Advancements)
 - [Modpacks and Datapacks](Modpacks-and-Datapacks)
 - [Jewelry Datapacks](Jewelry-Datapacks)

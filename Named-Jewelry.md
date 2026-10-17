@@ -12,7 +12,7 @@ Unique pieces with their own names, built-in spells and stats. They're only foun
 | **Amulet of Defence** | Uncommon | Necklace | Copper, Regular | Topaz | Magic Resistance | 100 | Infinite | 4 | 1 | 1 |
 | **Maldritch's First Amulet** | Uncommon | Necklace | Bone, Regular | Onyx | Harm | 150 | 300 | 7 | 1 | 1 |
 | **Aqua Ring** | Uncommon | Ring | Silver, Regular | Topaz | Water Breathing | 150 | Infinite | 5 | 1 | 2 |
-| **Journeyman's Bands** | Scarce | Bracelet | Gold, Great | Jadeite | Speed, Night Vision | 100 | Infinite | 7 | 0 | 3 |
+| **Journeyman's Bands** | Scarce | Bracelet | Silver, Great | White Pearl | Speed, Night Vision | 100 | Infinite | 6 | 0 | 3 |
 | **Medic's Token** | Scarce | Necklace | Gold, Great | Jadeite | Greater Healing | 300 | Infinite | 7 | 1 | 3 |
 | **Adephagia's Bounty** | Scarce | Bracelet | Gold, Great | Jadeite | Satiety | 300 | Infinite | 6 | 1 | 3 |
 | **Sal'andaar's Ward** | Rare | Necklace | Gold, Great | Ruby | Mana Tower Shield | 350 | 300 | 7 | 3 | 3 |

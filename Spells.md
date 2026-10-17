@@ -47,8 +47,8 @@ Cast when you take damage. Shields and resistances pay their mana cost out of th
 | **Shadow Armor** | 5 | Scarce | Reduces mob damage by 24% | 4 | every hit | - |
 | **Disembodied Armor** | 7 | Rare | Reduces mob damage by 32% | 5 | every hit | - |
 | **Fire Resistance** + | 1 | Common | Resists 30% of fire damage | damage resisted | - | - |
-| **Fire Ward** + | 4 | Scarce | Resists 70% of fire damage | damage resisted | - | - |
-| **Blessing of the Phoenix** | 7 | Rare | Resists 100% of fire damage | damage resisted | - | - |
+| **Fire Ward** + | 4 | Scarce | Resists 70% of fire damage (fire, lava, magma, fireballs) | damage resisted | - | - |
+| **Blessing of the Phoenix** | 7 | Rare | Resists 100% of fire damage (fire, lava, magma, fireballs) | damage resisted | - | - |
 | **Magic Resistance** + | 2 | Common | Resists 30% of magic damage (potions, poison, evoker fangs) | damage resisted | - | - |
 | **Magic Ward** + | 5 | Scarce | Resists 70% of magic damage (potions, poison, evoker fangs) | damage resisted | - | - |
 | **Sal'andaar's Magic Coat** | 8 | Epic | Resists 100% of magic damage (potions, poison, evoker fangs) | damage resisted | - | - |
@@ -59,7 +59,7 @@ Cast when you take damage. Shields and resistances pay their mana cost out of th
 
 ## Attack
 
-Damage nearby hostile mobs. Harm and Drain cast on their own; Reflection casts when you're hit, Paladin Strike when you hit.
+Damage nearby hostile mobs. Harm, Drain and Ring of Swords cast on their own (Ring of Swords when a hostile mob comes within range, one ring at a time); Reflection casts when you're hit, Paladin Strike when you hit.
 
 | Spell | Level | Rarity | Effect | Mana cost | Timing | Range |
 |---|---|---|---|---|---|---|
@@ -69,6 +69,8 @@ Damage nearby hostile mobs. Harm and Drain cast on their own; Reflection casts w
 | **Drain** + | 3 | Uncommon | Drains 2 hp from each hostile mob and heals you | 2 | every 9 s | 2 blocks |
 | **Greater Drain** + | 6 | Scarce | Drains 4 hp from each hostile mob and heals you | 3 | every 7.5 s | 4 blocks |
 | **Desiccate** + | 9 | Epic | Drains 6 hp from each hostile mob and heals you | 4 | every 6 s | 6 blocks |
+| **Ring of Swords** | 5 | Scarce | 4 spectral swords circle you for 20 s, 4 hp a hit; each shatters after 2 hits | 10 | cooldown 30 s | 6 blocks |
+| **Greater Ring of Swords** | 9 | Legendary | 6 spectral swords circle you for 25 s, 6 hp a hit; each shatters after 3 hits | 20 | cooldown 40 s | 6 blocks |
 | **Reflection** + | 3 | Uncommon | Reflects 100% of damage onto the mob that hit you | up to 5 | cooldown 5 s | 3 blocks |
 | **Crushing Response** + | 6 | Rare | Reflects 200% of damage onto the mob that hit you | up to 8 | cooldown 5 s | 6 blocks |
 | **Paladin Strike** | 4 | Scarce | Your hit does +4 hp, costing up to 2 of your hp | 1 | cooldown 5 s | - |
