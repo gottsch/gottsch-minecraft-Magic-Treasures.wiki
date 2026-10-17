@@ -23,6 +23,7 @@ This wiki covers both Forge 1.20.1 and NeoForge 1.21.1. Version numbers match ac
 - **[Spells](Spells):** every spell with its level, rarity, effect and mana cost.
 - **[Jewelry Stats](Jewelry-Stats):** materials, styles, gems and every standard piece's stats.
 - **[Named Jewelry](Named-Jewelry):** unique jewelry, Castle Rings and Hawk Rings.
+- **[Jewelry Sets](Jewelry-Sets):** the four named sets, their set bonuses and set weapons.
 - **[Lore Books](Lore-Books):** the fifteen books behind the named jewelry, and how to read them.
 - **[Advancements](Advancements):** the Magic Treasures advancement tab.
 - **[Modpacks and Datapacks](Modpacks-and-Datapacks):** server and client config, loot modifiers, tags and Curios slots.
