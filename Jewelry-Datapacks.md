@@ -1,6 +1,6 @@
 # Jewelry Datapacks
 
-*From 2.0.0 (NeoForge 1.21.1).* For modpack makers and datapack authors who want new jewelry: a material, a gem, a
+*From 2.0.0.* For modpack makers and datapack authors who want new jewelry: a material, a gem, a
 style or a named piece. Everything here is JSON in a datapack, with optional art in a resource pack. No code, no
 new items.
 

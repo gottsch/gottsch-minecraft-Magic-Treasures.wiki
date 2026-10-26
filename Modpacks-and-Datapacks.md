@@ -6,9 +6,9 @@ To add materials, gems, styles or named jewelry (from 2.0.0), see [Jewelry Datap
 
 | | Forge 1.20.1 | NeoForge 1.21.1 |
 |---|---|---|
-| Magic Treasures | 1.3.x | 1.3.2+ |
+| Magic Treasures | 2.0.0+ | 2.0.0+ |
 | Loader | Forge 47+ | NeoForge 21.1.117+ |
-| GottschCore | 2.6.0+ | 2.7.0+ |
+| GottschCore | 2.10.0+ | 2.7.0+ |
 | Treasure2 (optional) | 3.8.1+ | 5.0.0+ |
 | Common tags | `forge:` | `c:` |
 | Loot modifiers | `data/forge/loot_modifiers/` | `data/neoforge/loot_modifiers/` |

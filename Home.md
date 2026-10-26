@@ -2,9 +2,9 @@
   <img src="images/curseforge/headings/magic_treasures_title_stacked.png" alt="Magic Treasures">
 </p>
 
-Magic Treasures adds magic jewelry, gems and spells to Minecraft: 300+ items and 40+ spells. Find or craft rings, necklaces and bracelets, set gems in them, imbue them with spells at an anvil, and wear them to have the spells cast for you.
+Magic Treasures adds magic jewelry, gems and spells to Minecraft: 40+ spells, named jewelry, four jewelry sets and fifteen lore books. Find or craft rings, necklaces and bracelets, set gems in them, imbue them with spells at an anvil, and wear them to have the spells cast for you.
 
-This wiki covers both Forge 1.20.1 and NeoForge 1.21.1. Version numbers match across the two (Magic Treasures 1.3.2 is the same on both), and so do gameplay and numbers. The few differences, all for modpack and datapack makers, are on [Modpacks and Datapacks](Modpacks-and-Datapacks).
+This wiki covers both Forge 1.20.1 and NeoForge 1.21.1. Version numbers match across the two (Magic Treasures 2.0.0 is the same on both), and so do gameplay and numbers. The few differences, all for modpack and datapack makers, are on [Modpacks and Datapacks](Modpacks-and-Datapacks).
 
 ## Start here
 
