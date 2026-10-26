@@ -21,7 +21,7 @@ All integrations are optional. Magic Treasures only needs [GottschCore](https://
 
 With [Curios](https://www.curseforge.com/minecraft/mc-mods/curios), jewelry is worn in Curios slots: 1 ring, 1 necklace, 1 bracelet and 1 belt. Curios replaces the default setup, so hotbar jewelry no longer casts. The belt slot holds the [Skull Belt](Jewelry#skull-belt-mana-well).
 
-Wearing a ring, a necklace and a bracelet at once earns the **Fully Adorned** [advancement](Advancements).
+Wearing a ring, a necklace, a bracelet and a belt at once earns the **Dressed to the Nines** [advancement](Advancements).
 
 Modpacks can add more ring slots (see [Modpacks and Datapacks](Modpacks-and-Datapacks#curios-slots)).
 
@@ -29,6 +29,6 @@ Modpacks can add more ring slots (see [Modpacks and Datapacks](Modpacks-and-Data
 
 [Diamethysts!](https://www.curseforge.com/minecraft/mc-mods/diamethysts) shards and crystals can recharge jewelry at the anvil, like an Amethyst Shard or Emerald. See [Anvil](Anvil#recharge).
 
-## Patchouli
+## Patchouli (before 2.0)
 
-With [Patchouli](https://www.curseforge.com/minecraft/mc-mods/patchouli), the **Magic Treasures Guide** book is available in the Magic Treasures creative tab. It covers gems and jewelry in-game, in English and Spanish.
+Up to 1.4, the **Magic Treasures Guide** book needed [Patchouli](https://www.curseforge.com/minecraft/mc-mods/patchouli). From 2.0 it's the **Magic Treasures Manual**, in the Magic Treasures creative tab, and Patchouli isn't needed: the manual and the [lore books](Lore-Books) read in Gottsch Books, which comes inside Magic Treasures.

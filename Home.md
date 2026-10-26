@@ -16,7 +16,7 @@ This wiki covers both Forge 1.20.1 and NeoForge 1.21.1. Version numbers match ac
 - **[Anvil](Anvil):** adding and removing gems, adding spells, recharging and repairing.
 - **[Crafting](Crafting):** recipe scrolls, Jewelry Pliers and silver.
 - **[Where to Find](Where-to-Find):** ores, chest loot, mob drops and Treasure2.
-- **[Integrations](Integrations):** Curios, Treasure2, Diamethysts! and Patchouli.
+- **[Integrations](Integrations):** Curios, Treasure2 and Diamethysts!.
 
 ## Reference
 

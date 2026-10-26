@@ -9,7 +9,7 @@ You can find it or craft it.
 - **Find it:** jewelry, gems and spell scrolls turn up in vanilla chests (villages, dungeons, temples, strongholds and more) and drop from many mobs. With [Treasure2](https://www.curseforge.com/minecraft/mc-mods/treasure2) installed, its treasure chests are full of them too. See [Where to Find](Where-to-Find).
 - **Craft it:** find a **Ring Recipe**, **Necklace Recipe** or **Bracelet Recipe** scroll and combine it with 4 ingots (iron, copper, silver or gold) or 4 bones in a crafting table. See [Crafting](Crafting).
 
-Hover over jewelry to see its stats. Hold **Shift** for the full tooltip.
+Hover over jewelry to see its stats. Hold **Shift** for details.
 
 ## 2. Wear it
 
@@ -47,4 +47,4 @@ Each piece of jewelry only has a few recharges and repairs, shown in its tooltip
 - Bigger is better: **Great** and **Lord's** jewelry have more durability, mana and repairs, and a higher spell level than **Regular**.
 - Materials matter: gold is cheaper to cast with, bone hits harder, iron makes buffs last longer. See [Jewelry Stats](Jewelry-Stats#materials).
 - Look out for [Named Jewelry](Named-Jewelry): unique pieces that come with spells and often never wear out.
-- The **Magic Treasures Guide** book (needs [Patchouli](https://www.curseforge.com/minecraft/mc-mods/patchouli)) is in the Magic Treasures creative tab.
+- The **Magic Treasures Manual** is in the Magic Treasures creative tab. It needs nothing extra: its reader, Gottsch Books, comes inside Magic Treasures.

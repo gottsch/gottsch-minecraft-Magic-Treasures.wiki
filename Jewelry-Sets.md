@@ -8,7 +8,7 @@ Each of the four legendary jewelers left a set: their jewelry, plus a weapon and
 
 - **What counts as worn:** jewelry in your Curios slots (without Curios: jewelry in your hotbar, as for spells), the items in both hands, and your armor slots. A set weapon counts while you hold it.
 - **Bonuses** switch on at 2 pieces, at 4, and with the whole set. Each tier adds to the ones below it.
-- **Tooltips:** a set piece's tooltip names its set, lights up the pieces you're wearing and shows which bonuses are on. The jewelry HUD (top-left corner) lists the sets you're wearing pieces of, in green once a bonus is on.
+- **Tooltips:** a set piece's tooltip names its set and how many of its pieces you're wearing. Hold **Shift** to list the pieces (the ones you're wearing lit up) and the bonuses (lit up when they're on). The jewelry HUD (top-left corner) lists the sets you're wearing pieces of, in green once a bonus is on.
 - **Set weapons and armor carry no spells.** Instead:
   - **Siphon (weapons):** a full-strength hit on a mob puts mana back into the worn jewelry piece that has the smallest share of its mana left. Spam-clicking siphons nothing, and mana wells (the Skull Belt) never get any.
   - **Resonance (armor and shields):** each worn armor piece of a set gives the spells on that set's jewelry 10% more effect.

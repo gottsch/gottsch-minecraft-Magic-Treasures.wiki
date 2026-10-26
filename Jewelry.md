@@ -19,18 +19,25 @@ Belts are worn in the Curios belt slot (without Curios, keep them in your hotbar
 
 ## Reading the tooltip
 
-Hold **Shift** over a piece of jewelry to see:
+The tooltip opens with the jewelry's name and, under it, its type, gem and level: **Ring · Ruby · Lvl 4**. **Lvl** is the highest level spell scroll it accepts. Below that:
+
+| Part | Meaning |
+|---|---|
+| **Mana** bar | Mana left for casting (current/max). |
+| **Durability** bar | Casts left before it breaks (current/max). **∞** means it never wears out. |
+| **Spells** | Each spell's name and what it does, with its numbers in boxes: duration, cooldown, mana and so on. A **stacks** box means the spell stacks with the same spell on other jewelry. |
+| **Cost / Cooldown / Effect / Duration / Range** | Its spell modifiers, such as **Cost -11%**. Only the ones it has are shown. |
+| **Set** | For a [set](Jewelry-Sets) piece, the set's name and how many of its pieces you're wearing. |
+
+Hold **Shift** for details. They take the spells' place, so the tooltip still fits on the screen:
 
 | Line | Meaning |
 |---|---|
-| **Durability** [current/max] | Casts left before it breaks. **-Infinite-** means it never wears out. |
-| **Repairs** | How many more times it can be repaired. |
-| **Mana** [current/max] | Mana left for casting. |
-| **Recharges** | How many more times it can be recharged. |
-| **Spell Max. Level** | The highest level spell scroll it accepts. |
+| **Material** | What it's made of. |
 | **Stone** | The gem set in it, if any. |
-| **Spells** | Its spells and what they do. A **+** after a name means the spell stacks with the same spell on other jewelry. |
-| C / E / Fq / Cd / R | Its spell modifiers: mana **C**ost, **E**ffect, **F**re**q**uency, **C**oo**ld**own and **R**ange. |
+| **Repairs** | How many more times it can be repaired (not shown if it never wears out). |
+| **Recharges** | How many more times it can be recharged. |
+| **Set** | Each piece of the set (lit up if you're wearing it) and each bonus (lit up when it's on). |
 
 From 1.4.0, Magic Treasures tooltips also show the item, at double size, beside its name. Turn it off with `showTooltipIcon` in the client config (see [Modpacks and Datapacks](Modpacks-and-Datapacks#client-config)).
 
