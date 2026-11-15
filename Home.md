@@ -6,6 +6,8 @@ Magic Treasures adds magic jewelry, gems and spells to Minecraft: 40+ spells, na
 
 This wiki covers both Forge 1.20.1 and NeoForge 1.21.1. Version numbers match across the two (Magic Treasures 2.0.0 is the same on both), and so do gameplay and numbers. The few differences, all for modpack and datapack makers, are on [Modpacks and Datapacks](Modpacks-and-Datapacks).
 
+*Looking for the Hytale version? Its wiki is [here](https://github.com/gottsch/gottsch-hytale-Magic-Treasures/wiki).*
+
 ## Start here
 
 - **[Getting Started](Getting-Started):** your first piece of jewelry, step by step.
